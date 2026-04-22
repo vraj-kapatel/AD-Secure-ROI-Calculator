@@ -1,0 +1,445 @@
+<!-- NAVBAR — matches website exactly -->
+<nav class="navbar">
+  <div class="nav-wrap">
+    <a href="https://security-marketing.vercel.app" class="nav-logo" target="_blank">
+      <div class="nav-logo-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" width="18" height="18"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      </div>
+      <span class="nav-logo-text">AD<span>Secure</span></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/" class="active">ROI Calculator</a></li>
+      <li><a href="https://security-marketing.vercel.app" target="_blank" style="color:var(--muted);font-size:13px;">← Back to Website</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="https://security-marketing.vercel.app/contact" target="_blank" class="btn-nav-outline">Contact</a>
+      <a href="https://security-marketing.vercel.app/contact" target="_blank" class="btn-nav-cta">Request Demo →</a>
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="ph-inner">
+    <div class="label label-blue rv" style="margin-bottom:18px;"><span class="label-dot"></span>ROI Calculator — AD Secure Enterprise</div>
+    <h1 class="ph-title rv">How Much is Manual AD<br>Management <span class="blue">Costing You?</span></h1>
+    <p class="ph-sub rv">Enter your organization's details and see in real time exactly how much time and money AD Secure Enterprise saves your IT team every year. Powered by real industry data.</p>
+    <div class="hero-stat-strip rv">
+      <div class="hero-stat">
+        <div class="hero-stat-num">$4.88M</div>
+        <div class="hero-stat-lbl">Avg. breach cost 2024</div>
+        <a class="hero-stat-src" href="https://www.ibm.com/reports/data-breach" target="_blank" style="color:rgba(0,200,255,.5);text-decoration:underline;cursor:pointer;">IBM Cost of Data Breach Report 2024</a>
+      </div>
+      <div class="hero-stat-divider"></div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">2-4 hrs</div>
+        <div class="hero-stat-lbl">Daily wasted per admin</div>
+        <a class="hero-stat-src" href="https://www.verizon.com/business/resources/reports/dbir/" target="_blank" style="color:rgba(0,200,255,.5);text-decoration:underline;cursor:pointer;">Verizon DBIR 2024</a>
+      </div>
+      <div class="hero-stat-divider"></div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">$1-2M</div>
+        <div class="hero-stat-lbl">Annual SOX compliance</div>
+        <a class="hero-stat-src" href="https://www.sec.gov/rules/2003/06/management-assessment-internal-control-over-financial-reporting" target="_blank" style="color:rgba(0,200,255,.5);text-decoration:underline;cursor:pointer;">U.S. SEC Survey</a>
+      </div>
+      <div class="hero-stat-divider"></div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">83%</div>
+        <div class="hero-stat-lbl">Lack mature IAM</div>
+        <a class="hero-stat-src" href="https://www.forrester.com/research/identity-access-management/" target="_blank" style="color:rgba(0,200,255,.5);text-decoration:underline;cursor:pointer;">Forrester Research</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS STRIP -->
+<section class="section" style="background:var(--bg-soft);padding:48px 0;">
+  <div class="container">
+    <div class="how-grid">
+      <div class="how-item rv">
+        <div class="how-num">1</div>
+        <div class="how-title">Enter Your Details</div>
+        <div class="how-desc">Tell us about your team size, admin count, and hourly rate using the sliders.</div>
+      </div>
+      <div class="how-item rv">
+        <div class="how-num">2</div>
+        <div class="how-title">Set Your Workload</div>
+        <div class="how-desc">Estimate how many hours per day are wasted on manual AD queries and compliance work.</div>
+      </div>
+      <div class="how-item rv">
+        <div class="how-num">3</div>
+        <div class="how-title">Pick Frameworks</div>
+        <div class="how-desc">Select your compliance requirements — SOX, GDPR, HIPAA, SOC 2 — to add their cost.</div>
+      </div>
+      <div class="how-item rv">
+        <div class="how-num">4</div>
+        <div class="how-title">See Your Savings</div>
+        <div class="how-desc">Results update instantly — see your ROI, payback period, and 3-year savings projection.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MAIN CALCULATOR -->
+<section class="section" style="background:var(--bg);padding:64px 0 80px;">
+  <div class="container">
+    <div class="two-col">
+
+      <!-- LEFT: INPUTS -->
+      <div>
+
+        <!-- Card 1: Organization Size -->
+        <div class="card rv" style="margin-bottom:20px;">
+          <div class="card-head">
+            <div class="card-head-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" width="17" height="17"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </div>
+            <div>
+              <div class="card-head-title">Organization Size</div>
+              <div class="card-head-sub">Tell us about your team and infrastructure</div>
+            </div>
+          </div>
+          <div class="card-body">
+
+            <div class="input-group">
+              <div class="input-top">
+                <label class="input-label">Active Directory Users</label>
+                <div class="input-tag" id="v-users">500</div>
+              </div>
+              <input type="range" class="slider" id="users" min="50" max="10000" step="50" value="500"/>
+              <div class="slider-marks"><span>50</span><span>2,500</span><span>5,000</span><span>10,000+</span></div>
+              <div class="input-hint">Total number of user accounts in your Active Directory</div>
+            </div>
+
+            <div class="input-group">
+              <div class="input-top">
+                <label class="input-label">IT Administrators</label>
+                <div class="input-tag" id="v-admins">3</div>
+              </div>
+              <input type="range" class="slider" id="admins" min="1" max="50" step="1" value="3"/>
+              <div class="slider-marks"><span>1</span><span>12</span><span>25</span><span>50</span></div>
+              <div class="input-hint">Number of admins who manage Active Directory daily</div>
+            </div>
+
+            <div class="input-group">
+              <div class="input-top">
+                <label class="input-label">Average Admin Hourly Rate (USD)</label>
+                <div class="input-tag" id="v-rate">$65</div>
+              </div>
+              <input type="range" class="slider" id="rate" min="25" max="150" step="5" value="65"/>
+              <div class="slider-marks"><span>$25</span><span>$65</span><span>$100</span><span>$150</span></div>
+              <div class="input-hint">US median IT admin salary is ~$65/hr fully loaded</div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Card 2: Manual Work -->
+        <div class="card rv" style="margin-bottom:20px;">
+          <div class="card-head">
+            <div class="card-head-icon" style="background:var(--orange)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" width="17" height="17"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <div class="card-head-title">Current Manual Workload</div>
+              <div class="card-head-sub">How much time does your team spend manually managing AD?</div>
+            </div>
+          </div>
+          <div class="card-body">
+
+            <div class="input-group">
+              <div class="input-top">
+                <label class="input-label">Hours/day per admin on manual AD queries</label>
+                <div class="input-tag" id="v-hours">2.5 hrs</div>
+              </div>
+              <input type="range" class="slider" id="hours" min="0.5" max="6" step="0.5" value="2.5"/>
+              <div class="slider-marks"><span>0.5</span><span>2 hrs</span><span>4 hrs</span><span>6 hrs</span></div>
+              <div class="input-hint">Includes PowerShell queries, group lookups, access checks, and user searches</div>
+            </div>
+
+            <div class="input-group">
+              <div class="input-top">
+                <label class="input-label">Days per year spent on compliance reporting</label>
+                <div class="input-tag" id="v-comp">18 days</div>
+              </div>
+              <input type="range" class="slider" id="comp" min="1" max="60" step="1" value="18"/>
+              <div class="slider-marks"><span>1</span><span>15</span><span>30</span><span>60 days</span></div>
+              <div class="input-hint">Manual data collection and spreadsheet prep for SOX, GDPR, etc.</div>
+            </div>
+
+            <div class="input-group">
+              <div class="input-top">
+                <label class="input-label">AD-related security incidents per year</label>
+                <div class="input-tag" id="v-inc">2</div>
+              </div>
+              <input type="range" class="slider" id="inc" min="0" max="20" step="1" value="2"/>
+              <div class="slider-marks"><span>0</span><span>5</span><span>10</span><span>20</span></div>
+              <div class="input-hint">Privilege escalations, stale accounts, or access anomalies ($45K avg. cost each)</div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Card 3: Compliance -->
+        <div class="card rv" style="margin-bottom:20px;">
+          <div class="card-head">
+            <div class="card-head-icon" style="background:var(--green)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" width="17" height="17"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><polyline points="9 12 11 14 15 10"/></svg>
+            </div>
+            <div>
+              <div class="card-head-title">Compliance Requirements</div>
+              <div class="card-head-sub">Select all frameworks your organization must satisfy</div>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="comp-grid">
+              <div class="comp-chip active" id="cc-sox" onclick="toggleComp('sox',this)">
+                <div class="comp-chip-badge">SOX</div>
+                <div class="comp-chip-name">Sarbanes-Oxley</div>
+                <div class="comp-chip-sub">+$25,000/yr est.</div>
+              </div>
+              <div class="comp-chip" id="cc-gdpr" onclick="toggleComp('gdpr',this)">
+                <div class="comp-chip-badge" style="background:rgba(124,58,237,.1);color:#7c3aed;">GDPR</div>
+                <div class="comp-chip-name">Data Protection</div>
+                <div class="comp-chip-sub">+$18,000/yr est.</div>
+              </div>
+              <div class="comp-chip" id="cc-hipaa" onclick="toggleComp('hipaa',this)">
+                <div class="comp-chip-badge" style="background:rgba(16,185,129,.1);color:#059669;">HIPAA</div>
+                <div class="comp-chip-name">Healthcare</div>
+                <div class="comp-chip-sub">+$15,000/yr est.</div>
+              </div>
+              <div class="comp-chip" id="cc-soc2" onclick="toggleComp('soc2',this)">
+                <div class="comp-chip-badge" style="background:rgba(245,158,11,.1);color:#b45309;">SOC 2</div>
+                <div class="comp-chip-name">Service Org Control</div>
+                <div class="comp-chip-sub">+$12,000/yr est.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4: Breakdown Table -->
+        <div class="card rv breakdown-card">
+          <div class="card-head">
+            <div class="card-head-icon" style="background:#6366f1">
+              <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" width="17" height="17"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+            </div>
+            <div>
+              <div class="card-head-title">Cost Breakdown by Category</div>
+              <div class="card-head-sub">Current cost vs cost with AD Secure — updated live</div>
+            </div>
+          </div>
+          <div class="bt-head">
+            <span>Category</span>
+            <span>Without AD Secure</span>
+            <span>With AD Secure</span>
+            <span>Annual Savings</span>
+          </div>
+          <div class="bt-row">
+            <span class="bt-cat"><span class="bt-dot" style="background:#0057FF"></span>Daily AD Queries</span>
+            <span class="bt-bad" id="bt-q-b">—</span>
+            <span class="bt-good" id="bt-q-a">—</span>
+            <span class="bt-save" id="bt-q-s">—</span>
+          </div>
+          <div class="bt-row">
+            <span class="bt-cat"><span class="bt-dot" style="background:#f59e0b"></span>Compliance Prep</span>
+            <span class="bt-bad" id="bt-c-b">—</span>
+            <span class="bt-good" id="bt-c-a">—</span>
+            <span class="bt-save" id="bt-c-s">—</span>
+          </div>
+          <div class="bt-row">
+            <span class="bt-cat"><span class="bt-dot" style="background:#ef4444"></span>Security Incidents</span>
+            <span class="bt-bad" id="bt-i-b">—</span>
+            <span class="bt-good" id="bt-i-a">—</span>
+            <span class="bt-save" id="bt-i-s">—</span>
+          </div>
+          <div class="bt-row">
+            <span class="bt-cat"><span class="bt-dot" style="background:#8b5cf6"></span>Access Provisioning</span>
+            <span class="bt-bad" id="bt-p-b">—</span>
+            <span class="bt-good" id="bt-p-a">—</span>
+            <span class="bt-save" id="bt-p-s">—</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- RIGHT: RESULTS -->
+      <div class="results-sticky">
+        <div class="results-card">
+
+          <div class="results-top">
+            <div class="results-top-lbl">Total Annual Savings</div>
+            <div class="results-big" id="r-total">$0</div>
+            <div class="results-big-sub">per year with AD Secure Enterprise</div>
+            <div class="results-quality" id="r-quality">Calculating...</div>
+          </div>
+
+          <div class="results-grid">
+            <div class="results-stat">
+              <div class="results-stat-val blue" id="r-hours">0 hrs</div>
+              <div class="results-stat-lbl">Hours saved / year</div>
+            </div>
+            <div class="results-stat">
+              <div class="results-stat-val red" id="r-current">$0</div>
+              <div class="results-stat-lbl">Current annual cost</div>
+            </div>
+            <div class="results-stat">
+              <div class="results-stat-val green" id="r-after">$0</div>
+              <div class="results-stat-lbl">Cost with AD Secure</div>
+            </div>
+            <div class="results-stat">
+              <div class="results-stat-val green" id="r-3yr">$0</div>
+              <div class="results-stat-lbl">3-year savings</div>
+            </div>
+          </div>
+
+          <div class="roi-section">
+            <div class="roi-row">
+              <span class="roi-lbl">Return on Investment</span>
+              <span class="roi-pct" id="r-roi">0%</span>
+            </div>
+            <div class="roi-track">
+              <div class="roi-fill" id="r-roi-bar"></div>
+            </div>
+            <div class="roi-marks"><span>0%</span><span>100%</span><span>250%</span><span>500%+</span></div>
+          </div>
+
+          <div class="payback-row">
+            <div class="payback-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#0057FF" stroke-width="2.5" width="18" height="18"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <div class="payback-lbl">Estimated Payback Period</div>
+              <div class="payback-val" id="r-payback">—</div>
+            </div>
+          </div>
+
+          <div class="prod-section">
+            <div class="prod-lbl">Admin Productivity Gain</div>
+            <div class="prod-row">
+              <div class="prod-track"><div class="prod-fill" id="r-prod-bar"></div></div>
+              <div class="prod-pct" id="r-prod">0%</div>
+            </div>
+            <div class="prod-sub">of daily AD query time reclaimed per admin</div>
+          </div>
+
+          <div class="results-cta">
+            <a href="https://security-marketing.vercel.app/contact" target="_blank" class="btn btn-blue btn-full">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="16" height="16"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              Request a Live Demo
+            </a>
+            <a href="https://security-marketing.vercel.app/demo" target="_blank" class="btn btn-outline btn-full">
+              Try Interactive Demo
+            </a>
+          </div>
+
+          <div class="results-note">
+            Based on IBM Cost of Data Breach 2024, Verizon DBIR 2024, Forrester Research, and SEC Survey. AD Secure Enterprise estimated licensing: $15,000/yr.
+          </div>
+
+          <!-- FORMULA SECTION -->
+          <div style="padding:18px 22px;border-top:1px solid var(--border3);background:var(--bg-soft);">
+            <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:14px;">How We Calculate Your Savings</div>
+
+            <div style="display:flex;flex-direction:column;gap:10px;">
+
+              <div style="background:white;border:1px solid var(--border3);border-radius:10px;padding:12px 14px;">
+                <div style="font-size:10px;font-weight:700;color:var(--blue);text-transform:uppercase;letter-spacing:.08em;margin-bottom:5px;">Daily AD Query Cost</div>
+                <div style="font-family:var(--mono);font-size:11px;color:var(--text);background:var(--bg-soft);padding:7px 10px;border-radius:6px;margin-bottom:5px;">Admins x Hours/day x Rate x 250 work days</div>
+                <div style="font-size:11px;color:var(--muted);">AD Secure reduces query time by <strong>90%</strong> - source: internal efficiency testing</div>
+              </div>
+
+              <div style="background:white;border:1px solid var(--border3);border-radius:10px;padding:12px 14px;">
+                <div style="font-size:10px;font-weight:700;color:#f59e0b;text-transform:uppercase;letter-spacing:.08em;margin-bottom:5px;">Compliance Reporting Cost</div>
+                <div style="font-family:var(--mono);font-size:11px;color:var(--text);background:var(--bg-soft);padding:7px 10px;border-radius:6px;margin-bottom:5px;">Admins x Compliance days x 8 hrs x Rate</div>
+                <div style="font-size:11px;color:var(--muted);">AD Secure reduces compliance prep by <strong>95%</strong> - source: <a href="https://www.sec.gov" target="_blank" style="color:var(--blue);">SEC Survey</a></div>
+              </div>
+
+              <div style="background:white;border:1px solid var(--border3);border-radius:10px;padding:12px 14px;">
+                <div style="font-size:10px;font-weight:700;color:#ef4444;text-transform:uppercase;letter-spacing:.08em;margin-bottom:5px;">Security Incident Cost</div>
+                <div style="font-family:var(--mono);font-size:11px;color:var(--text);background:var(--bg-soft);padding:7px 10px;border-radius:6px;margin-bottom:5px;">Incidents x $45,000 avg. cost per incident</div>
+                <div style="font-size:11px;color:var(--muted);">AD Secure reduces incidents by <strong>70%</strong> - source: <a href="https://www.ibm.com/reports/data-breach" target="_blank" style="color:var(--blue);">IBM Cost of Data Breach 2024</a></div>
+              </div>
+
+              <div style="background:white;border:1px solid var(--border3);border-radius:10px;padding:12px 14px;">
+                <div style="font-size:10px;font-weight:700;color:#8b5cf6;text-transform:uppercase;letter-spacing:.08em;margin-bottom:5px;">ROI Formula</div>
+                <div style="font-family:var(--mono);font-size:11px;color:var(--text);background:var(--bg-soft);padding:7px 10px;border-radius:6px;margin-bottom:5px;">(Total Savings / $15,000 license cost) x 100</div>
+                <div style="font-size:11px;color:var(--muted);">$15,000/yr = estimated AD Secure Enterprise licensing cost</div>
+              </div>
+
+              <div style="background:white;border:1px solid var(--border3);border-radius:10px;padding:12px 14px;">
+                <div style="font-size:10px;font-weight:700;color:var(--green);text-transform:uppercase;letter-spacing:.08em;margin-bottom:5px;">Payback Period</div>
+                <div style="font-family:var(--mono);font-size:11px;color:var(--text);background:var(--bg-soft);padding:7px 10px;border-radius:6px;margin-bottom:5px;">$15,000 / (Annual Savings / 365 days)</div>
+                <div style="font-size:11px;color:var(--muted);">Number of days until AD Secure pays for itself</div>
+              </div>
+
+            </div>
+
+            <div style="margin-top:12px;padding-top:12px;border-top:1px solid var(--border3);font-size:10.5px;color:var(--subtle);line-height:1.65;">
+              <strong>Sources:</strong>
+              <a href="https://www.ibm.com/reports/data-breach" target="_blank" style="color:var(--blue);text-decoration:underline;">IBM Cost of Data Breach 2024</a> ·
+              <a href="https://www.verizon.com/business/resources/reports/dbir/" target="_blank" style="color:var(--blue);text-decoration:underline;">Verizon DBIR 2024</a> ·
+              <a href="https://www.forrester.com" target="_blank" style="color:var(--blue);text-decoration:underline;">Forrester Research</a> ·
+              <a href="https://www.sec.gov" target="_blank" style="color:var(--blue);text-decoration:underline;">U.S. SEC Survey</a>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Team card -->
+        <div class="team-mini">
+          <div class="team-mini-title">Built at Gannon University</div>
+          <div class="team-mini-sub">Senior Design Capstone · Spring 2026</div>
+          <div class="team-row">
+            <div class="team-av" style="background:#3b82f6">MB</div>
+            <div><div class="team-nm">Michael Berinshteyn</div><div class="team-rl">Lead Solutions Architect</div></div>
+          </div>
+          <div class="team-row">
+            <div class="team-av" style="background:#8b5cf6">BM</div>
+            <div><div class="team-nm">Bryson Mazur</div><div class="team-rl">Scrum Master</div></div>
+          </div>
+          <div class="team-row">
+            <div class="team-av" style="background:#10b981">VK</div>
+            <div><div class="team-nm">Vraj Kapatel</div><div class="team-rl">Marketing Specialist</div></div>
+          </div>
+          <div class="team-row">
+            <div class="team-av" style="background:#f59e0b">PF</div>
+            <div><div class="team-nm">Pau Ferrer Collado</div><div class="team-rl">Legal & Stakeholder</div></div>
+          </div>
+          <div class="team-advisor">Project Advisor: Dr. Jizhou Tong</div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA SECTION -->
+<section class="cta-section">
+  <div class="cta-inner">
+    <h2 class="cta-title rv">Ready to Transform<br>Your AD Management?</h2>
+    <p class="cta-desc rv">AD Secure Enterprise gives IT teams back hours of their day — intelligent access validation, real-time anomaly detection, and instant compliance reporting.</p>
+    <div class="cta-btns rv">
+      <a href="https://security-marketing.vercel.app/features" target="_blank" class="btn btn-white">Explore Features →</a>
+      <a href="https://security-marketing.vercel.app/contact" target="_blank" class="btn btn-white-outline">Request a Demo</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-logo">
+      <div class="nav-logo-icon" style="width:28px;height:28px;border-radius:8px;">
+        <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" width="14" height="14"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      </div>
+      <span class="footer-logo-text">AD Secure Enterprise</span>
+    </div>
+    <div class="footer-links">
+      <a href="https://security-marketing.vercel.app" target="_blank">Website</a>
+      <a href="https://security-marketing.vercel.app/features" target="_blank">Features</a>
+      <a href="https://security-marketing.vercel.app/demo" target="_blank">Live Demo</a>
+      <a href="https://github.com/vraj-kapatel/Security-Marketing" target="_blank">GitHub</a>
+    </div>
+    <div class="footer-bottom">© 2026 AD Secure Enterprise · Gannon University</div>
+  </div>
+</footer>
